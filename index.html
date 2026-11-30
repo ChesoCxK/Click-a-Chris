@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click A Chris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Click A Chris</h1>
+
+    <!-- ZONA PRINCIPAL DEL JUEGO -->
+    <div id="zona-juego">
+
+        <!-- ZONA DE CHRIS -->
+        <div id="zona-chris">
+
+            <h2>Chrises: <span id="contador">0</span></h2>
+
+            <img src="chris.png" id="chris" alt="Chris">
+
+            <div id="botones">
+
+                <button id="guardar">
+                    💾 Guardar progreso
+                </button>
+
+                <button id="borrar">
+                    🗑️ Eliminar progreso
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- REPRODUCTOR MUSICAL -->
+        <div id="reproductor" hidden>
+
+            <div id="controles-musica">
+
+                <button id="cancionAnterior">❮</button>
+
+                <h2 id="nombreCancion"></h2>
+
+                <button id="cancionSiguiente">❯</button>
+
+            </div>
+
+            <img id="portadaAlbum" alt="Portada del álbum">
+
+        </div>
+
+
+        <!-- INICIO DE LA TIENDA -->
+        <section id="tienda">
+
+            <h2>🛒 Tienda</h2>
+
+
+            <!-- PRODUCTO 01 - GALLETITA -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/galletita.png" class="imagen-producto" alt="Galletita">
+
+                    <div class="texto-producto">
+                        <h3>Galletita</h3>
+                        <p>Sube tu dopamina.</p>
+                        <p>+1/click</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarGalletita">
+                    Comprar (10 chrises)
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCTO 02 - BAÑO -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/baño.png" class="imagen-producto" alt="Baño">
+
+                    <div class="texto-producto">
+                        <h3>Baño</h3>
+                        <p>Chris está más limpio y ahora te gusta tocar a Chris.</p>
+                        <p>+3/click</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarBano">
+                    Comprar (50 chrises)
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCTO 03 - CRIKOPESO -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/crikopeso.png" class="imagen-producto" alt="Crikopeso">
+
+                    <div class="texto-producto">
+                        <h3>Crikopeso</h3>
+                        <p>Descubres los puntos del canal y canjeas más clicks.</p>
+                        <p>+5/click</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarCrikopeso">
+                    Comprar (70 chrises)
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCTO 04 - CRAXKERIN -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/craxkerin.png" class="imagen-producto" alt="Craxkerin">
+
+                    <div class="texto-producto">
+                        <h3>Craxkerin</h3>
+                        <p>Un pequeño craxkerin te ayuda a lidiar con Chris.</p>
+                        <p>+3/s</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarCraxkerin">
+                    Comprar (70 chrises)
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCTO 05 - SOUNDTRACK -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/soundtrack.png" class="imagen-producto" alt="Soundtrack">
+
+                    <div class="texto-producto">
+                        <h3>Soundtrack</h3>
+                        <p>Musica chida w</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarSoundtrack">
+                    Comprar (70 chrises)
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCTO 06 - MICHI SEMANAL -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/michisemanal.png" class="imagen-producto" alt="Michi semanal">
+
+                    <div class="texto-producto">
+                        <h3>Michi semanal</h3>
+                        <p>Ganas el michi semanal y ahora te sientes más fuerte.</p>
+                        <p>+15/click</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarMichiSemanal">
+                    Comprar (150 chrises)
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCTO 07 - DISCORD -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/discord.png" class="imagen-producto" alt="Discord">
+
+                    <div class="texto-producto">
+                        <h3>Discord</h3>
+                        <p>Te uniste al DC de Chris y los fans te ayudan con Chris.</p>
+                        <p>+10/s</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarDiscord">
+                    Comprar (200 chrises)
+                </button>
+
+            </div>
+
+
+            <!-- AÑADIR FUTUROS PRODUCTOS AQUÍ -->
+            <!-- PRODUCTO 08 - FOLLOW -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/follow.png" class="imagen-producto" alt="Follow">
+
+                    <div class="texto-producto">
+                        <h3>Follow</h3>
+                        <p>Sigues a Chris, y ya w.</p>
+                        <p>+30/click</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarFollow">
+                    Comprar (300 chrises)
+                </button>
+
+            </div>
+            <!-- PRODUCTO 09 - GAMEPLAY -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/gameplay.png" class="imagen-producto" alt="Gameplay">
+
+                    <div class="texto-producto">
+                        <h3>Gameplay</h3>
+                        <p>Juegas Roblox con Chris y lo papeaste.</p>
+                        <p>+50/click</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarGameplay">
+                    Comprar (700 chrises)
+                </button>
+
+            </div>
+            <!-- PRODUCTO 10 - PLATANITA -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/platanita.png" class="imagen-producto" alt="Platanita">
+
+                    <div class="texto-producto">
+                        <h3>Platanita</h3>
+                        <p>Platanita quiere tocar a Chris.</p>
+                        <p>+50/s</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarPlatanita">
+                    Comprar (1000 chrises)
+                </button>
+
+            </div>
+            <!-- PRODUCTO 11 - SUB -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/sub.png" class="imagen-producto" alt="Sub">
+
+                    <div class="texto-producto">
+                        <h3>Sub</h3>
+                        <p>Le diste una sub a Chris y conseguiste los beneficios.</p>
+                        <p>Click ×10</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarSub">
+                    Comprar (1500 chrises)
+                </button>
+
+            </div>
+            <!-- PRODUCTO 12 - MICHILAND -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/michiland.png" class="imagen-producto" alt="Michiland">
+
+                    <div class="texto-producto">
+                        <h3>Michiland</h3>
+                        <p>Pagas el Aternos y los fans te recompensan.</p>
+                        <p>+100/s</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarMichiland">
+                    Comprar (10000 chrises)
+                </button>
+
+            </div>
+            <!-- PRODUCTO 13 - VIP -->
+            <div class="producto">
+
+                <div class="info-producto">
+
+                    <img src="productos/vip.png" class="imagen-producto" alt="VIP">
+
+                    <div class="texto-producto">
+                        <h3>VIP</h3>
+                        <p>Canjeas un VIP en el canal de Chris.</p>
+                        <p>2 clicks/s + S ×10</p>
+                    </div>
+
+                </div>
+
+                <button id="comprarVIP">
+                    Comprar (100000 chrises)
+                </button>
+
+            </div>
+
+        </section>
+        <!-- FIN DE LA TIENDA -->
+
+    </div>
+    <!-- FIN DE LA ZONA PRINCIPAL -->
+
+
+    <!-- ARCHIVOS JAVASCRIPT -->
+    <script src="script.js"></script>
+    <script src="musica.js"></script>
+    <script src="tienda.js"></script>
+
+</body>
+
+</html>

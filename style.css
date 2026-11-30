@@ -1,0 +1,128 @@
+
+#chris {
+    display: block;
+    width: 200px;
+    margin: 0 0 15px 0;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+#chris:active {
+    transform: scale(0.9);
+}
+
+#botones {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+#zona-juego {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+#zona-chris {
+    flex: 0 0 auto;
+}
+#tienda {
+    width: 300px;
+    padding: 15px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+#tienda h2 {
+    text-align: center;
+    margin-top: 0;
+}
+.producto {
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #f2f2f2;
+}
+
+.producto h3 {
+    margin-top: 0;
+}
+
+.producto button {
+    width: 100%;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.producto button:disabled {
+    cursor: default;
+    opacity: 0.6;
+}
+.info-producto {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.imagen-producto {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.texto-producto h3 {
+    margin: 0 0 5px 0;
+}
+
+.texto-producto p {
+    margin: 4px 0;
+}
+/* REPRODUCTOR MUSICAL */
+
+#reproductor {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+#reproductor[hidden] {
+    display: none;
+}
+
+#controles-musica {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#nombreCancion {
+    font-size: 20px;
+}
+
+#controles-musica button {
+    font-size: 25px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+#controles-musica button:hover {
+    transform: scale(1.2);
+}
+
+#portadaAlbum {
+    width: 250px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    margin-top: 15px;
+    border-radius: 10px;
+}
